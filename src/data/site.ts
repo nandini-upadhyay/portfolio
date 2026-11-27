@@ -1,34 +1,30 @@
-// Central content source for the portfolio. Aligned with Deepak Kumar's resume.
+// Central content source for the portfolio. Aligned with Nandini Upadhyay's resume.
 
 export const site = {
-  name: 'Deepak Kumar',
-  role: 'Senior Software Developer',
-  tagline: 'Java · Spring Boot · Microservices · Cloud',
-  location: 'Pune, Maharashtra, India',
-  email: 'deepakprajapati.officials@gmail.com',
-  // Resume fallback in /public — used for local dev and as the seed uploaded to R2.
+  name: 'Nandini Upadhyay',
+  role: 'HR Operations Specialist',
+  tagline: 'Global Onboarding · Background Verification · I-9 Compliance · HR Analytics',
+  location: 'Pune, India',
+  email: 'nandiniupadhyayknw2@gmail.com',
+  // Resume fallback in /public — used for local dev and as the seed uploaded to the Worker.
   // In production the live resume is served by the Worker ("/resume"), so it can be
   // re-uploaded from the admin panel without a redeploy.
   resumeUrl: 'resume.pdf',
   // Filename used when the resume is downloaded. Mirrors the Worker's
   // RESUME_FILENAME (wrangler.toml) so the static fallback and the Worker agree.
-  resumeDownloadName: 'Deepak_Kumar_Senior_Java_Developer.pdf',
+  resumeDownloadName: 'Nandini_Upadhyay_HR_Operations.pdf',
   // Cloudflare Worker backend (analytics + secure admin + resume storage).
-  // After you deploy the Worker, replace this with its real URL, e.g.
-  // 'https://portfolio.<your-subdomain>.workers.dev' (no trailing slash).
+  // TODO: set to Nandini's deployed Worker URL after `wrangler deploy`.
   // While it still contains "CHANGE-ME" the site keeps working: the resume link
   // falls back to /public and analytics beacons are skipped.
   workerUrl: 'https://CHANGE-ME.workers.dev',
-  url: 'https://sudo-deepak.github.io/portfolio',
+  // TODO: set to https://<nandini-github-username>.github.io/<repo-name>
+  url: 'https://CHANGE-ME.github.io/nandini-portfolio',
   description:
-    'Senior Software Developer with 4+ years of experience designing scalable, secure, high-performance enterprise systems with Java, Spring Boot, microservices, and cloud.',
+    'Detail-oriented HR Operations Specialist with 3.5+ years supporting global onboarding, background verification, and I-9/E-Verify compliance across the US & India — with strong HR analytics in Power BI and Excel.',
   socials: {
-    email: 'mailto:deepakprajapati.officials@gmail.com',
-    linkedin: 'https://linkedin.com/in/deepak-kumar-8362b1154',
-    github: 'https://github.com/Sudo-Deepak',
-    youtube: 'https://www.youtube.com/@JavaRevisit',
-    instagram: 'https://www.instagram.com/java.revisit',
-    topmate: 'https://topmate.io/sudo_deepak',
+    email: 'mailto:nandiniupadhyayknw2@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/nandini-upadhyay-5708771b8',
   },
 };
 
@@ -43,254 +39,306 @@ export function resumeHref(base: string): string {
 
 export const nav = [
   { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
+  { label: 'Expertise', href: '#skills' },
   { label: 'Experience', href: '#experience' },
-  { label: 'Projects', href: '#projects' },
+  { label: 'Initiatives', href: '#projects' },
   { label: 'Services', href: '#services' },
   { label: 'Education', href: '#education' },
   { label: 'Contact', href: '#contact' },
 ];
 
 export const metrics = [
-  { target: 4, suffix: '+', label: 'Years building production systems' },
-  { target: 15, suffix: '+', label: 'Systems & services shipped' },
-  { target: 5, suffix: '+', label: 'Industry domains delivered across' },
-  { target: 60, prefix: '~', suffix: '%', label: 'Peak performance boost achieved' },
+  { target: 200, suffix: '+', label: 'Form I-9 verifications monthly' },
+  { target: 100, suffix: '%', label: 'USCIS & DHS compliance maintained' },
+  { target: 3, suffix: '.5+', label: 'Years in HR operations' },
+  { target: 5, suffix: '+', label: 'HRMS & screening platforms' },
 ];
 
 export const whatIBuild = [
   {
-    icon: 'server',
-    title: 'Enterprise Backend Systems',
-    body: 'High-performance APIs, microservices, and database-driven platforms built for scale, reliability, and secure business-critical workflows.',
+    icon: 'user-check',
+    title: 'Onboarding & Verification',
+    body: 'End-to-end global onboarding — background checks, work authorization, and I-9 / E-Verify processing handled accurately and on time.',
   },
   {
-    icon: 'plug',
-    title: 'Business & Integrations',
-    body: 'Payments, file storage, payroll, and enterprise (SAP, OpenText) integrations that streamline operations and reduce manual errors.',
+    icon: 'shield-check',
+    title: 'Compliance & Audit Readiness',
+    body: 'USCIS, DHS, and HIPAA-aligned processes with airtight documentation that holds up to internal and external audits.',
   },
   {
-    icon: 'layers',
-    title: 'Full-Stack Solutions',
-    body: 'Backend-first systems designed for clean API consumption and pragmatic frontend collaboration into end-to-end, production-ready products.',
+    icon: 'bar-chart-3',
+    title: 'HR Analytics & Reporting',
+    body: 'Power BI dashboards and Excel reporting that turn HR data into clear KPIs, SLA tracking, and better decisions.',
   },
   {
-    icon: 'sparkles',
-    title: 'Smart Automation & AI',
-    body: 'Intelligent workflows and automation using Spring AI and data-driven techniques to improve efficiency and user experience.',
+    icon: 'workflow',
+    title: 'HR Process Automation',
+    body: 'Streamlined HR and TA workflows using Google Workspace, Zapier / Make, and AI tools to cut manual effort and errors.',
   },
 ];
 
 export const skillGroups = [
-  { icon: 'code-2', title: 'Languages', items: ['Java (8/11/17)', 'SQL', 'JavaScript'] },
   {
-    icon: 'cpu',
-    title: 'Frameworks & Libraries',
-    items: ['Spring Boot', 'Spring Cloud', 'Spring Security', 'Spring Data JPA', 'Hibernate', 'Spring AI'],
-  },
-  { icon: 'layout', title: 'Frontend', items: ['React JS', 'HTML', 'CSS'] },
-  { icon: 'database', title: 'Databases', items: ['MySQL', 'PostgreSQL', 'MongoDB', 'SAP HANA'] },
-  {
-    icon: 'repeat',
-    title: 'Messaging & Integrations',
-    items: ['Apache Kafka', 'RabbitMQ', 'Stripe', 'Box', 'OpenText', 'Staffology'],
-  },
-  { icon: 'cloud', title: 'Cloud & DevOps', items: ['AWS (EC2, S3, RDS, CloudFront)', 'Docker', 'Kubernetes', 'Jenkins', 'CI/CD'] },
-  { icon: 'server', title: 'SAP Technologies', items: ['CDS', 'OData', 'CQN', 'SAP BTP', 'CAP'] },
-  {
-    icon: 'layout-dashboard',
-    title: 'Architecture & Design',
-    items: ['Microservices', 'Event-Driven', 'REST APIs', 'GraphQL', 'WebSocket', 'Design Patterns'],
+    icon: 'clipboard-check',
+    title: 'HR Operations & Compliance',
+    items: [
+      'I-9 & E-Verify',
+      'Background Verification (HireRight)',
+      'Work Authorization (EMEA/APAC)',
+      'Onboarding & Offboarding',
+      'HR Documentation',
+      'Data Accuracy & Confidentiality',
+    ],
   },
   {
-    icon: 'wrench',
-    title: 'Tools & Testing',
-    items: ['Git', 'Maven', 'Gradle', 'Postman', 'Jira', 'JUnit', 'Mockito', 'Liquibase', 'IntelliJ Profiler'],
+    icon: 'bar-chart-3',
+    title: 'HR Analytics & Reporting',
+    items: ['Power BI', 'MS Excel (Pivot, Validation)', 'HR Dashboards', 'KPI & SLA Tracking', 'Data Visualization'],
+  },
+  {
+    icon: 'bot',
+    title: 'AI & Automation',
+    items: ['NotebookLM', 'Google Apps Script', 'ChatGPT / Gemini / Copilot', 'Zapier / Make', 'Workflow Automation'],
+  },
+  {
+    icon: 'monitor',
+    title: 'Systems & Platforms',
+    items: ['Workday', 'SAP SuccessFactors', 'ATS', 'SharePoint', 'MS Office Suite', 'Google Workspace'],
+  },
+  {
+    icon: 'users',
+    title: 'Communication & Coordination',
+    items: [
+      'Cross-Functional (TA, Finance, Legal)',
+      'Stakeholder Communication',
+      'Escalation Handling',
+      'Candidate Query Resolution',
+      'Global HR Coordination',
+    ],
+  },
+  {
+    icon: 'sparkles',
+    title: 'Strengths',
+    items: [
+      'Attention to Detail',
+      'Process Improvement',
+      'Confidentiality & Ethics',
+      'Time Management',
+      'Data-Driven Decisions',
+      'Adaptability',
+    ],
   },
 ];
 
 export const experience = [
   {
-    role: 'Senior Developer',
-    company: 'AsInt, Inc.',
-    link: 'https://asint.net',
-    period: 'Aug 2024 – Present',
+    role: 'HR Operations Associate — I-9 & Employment Verification',
+    company: 'Tata Consultancy Services (TCS)',
+    link: 'https://www.tcs.com',
+    period: 'Dec 2025 – Present',
+    location: 'Mumbai, India',
+    summary:
+      'Processing US employment-eligibility verification at scale (on payroll with Tekskills Inc.), maintaining full federal compliance across a high-volume caseload.',
+    points: [
+      'Process 200+ Form I-9 verifications monthly in Workday for new hires and rehires at 100% USCIS/DHS compliance.',
+      'Create, monitor, and resolve E-Verify cases — handling TNCs and FANs within federal timelines.',
+      'Review and validate List A/B/C employment-eligibility documents for accuracy and authenticity.',
+      'Process remote-hire I-9 verifications via authorized representatives across multi-state workforces.',
+      'Support I-9 audit readiness, contributing to zero non-compliance findings in internal/external audits.',
+    ],
+  },
+  {
+    role: 'Human Resource Coordinator',
+    company: 'The Shams Group',
+    link: '#',
+    period: 'Jun 2024 – Nov 2025',
     location: 'Remote',
     summary:
-      'Leading backend development of an enterprise Asset Integrity Suite (AIS) for the Oil & Gas domain, delivering accurate, scalable workflows integrated with SAP S/4HANA and SAP HANA.',
+      'Owned global onboarding and background verification for US and India new hires and contractors, tightening SLA adherence and candidate experience.',
     points: [
-      'Architected core modules integrating SAP S/4HANA & SAP HANA, supporting 1000+ daily asset transactions.',
-      'Engineered asset-integrity calculations (TMIN, MAWP, corrosion rate), improving computational accuracy by ~40%.',
-      'Optimized SAP HANA SQL views and CDS models, reducing query latency by 25–30%.',
-      'Resolved memory leaks with IntelliJ Profiler, cutting memory usage by ~45%.',
-      'Refactored modules using Factory & Strategy patterns, lowering maintenance effort by ~50%.',
-      'Implemented a distributed scheduler-lock to prevent duplicate job execution in concurrent environments.',
-      'Mentored interns and drove clean-code standards, maintaining 95% sprint-delivery consistency.',
+      'Managed global onboarding, ensuring documentation and background checks were complete and compliant.',
+      'Administered background verification via HireRight, reviewing reports and escalating complex cases.',
+      'Coordinated work-authorization documentation, maintaining 100% accuracy for audit readiness.',
+      'Monitored onboarding cases through HR systems and trackers to ensure SLA adherence.',
+      'Partnered with Talent Acquisition and HR Services to resolve discrepancies and improve onboarding.',
     ],
   },
   {
-    role: 'Software Engineer',
-    company: 'Coditas Solutions LLP',
-    link: 'https://coditas.com',
-    period: 'Oct 2023 – Jul 2024',
+    role: 'Human Resource Executive',
+    company: 'Huntsmen & Barons',
+    link: '#',
+    period: 'Feb 2023 – Feb 2024',
     location: 'Pune, India',
-    summary:
-      'Delivered secure, scalable backend systems across healthcare, HR, and enterprise products with a focus on microservices, API performance, and cloud deployments.',
+    summary: 'Ran end-to-end onboarding, HR documentation, and compliance verification for new hires.',
     points: [
-      'Built microservices with Spring Boot & Spring Cloud, improving scalability and fault tolerance.',
-      'Reduced system downtime by ~40% through performance tuning and optimization.',
-      'Optimized MySQL/PostgreSQL schemas and queries, improving database performance by ~60%.',
-      'Secured services with JWT & Spring Security and API Gateway routing via Spring Cloud Gateway.',
-      'Improved API performance through caching, pagination, and indexing; integrated Stripe and Box.',
+      'Oversaw end-to-end onboarding, HR documentation, and compliance verification.',
+      'Ensured accuracy and completeness of employee data within HR systems and audit files.',
+      'Processed HR transactions for attendance, timesheets, and exits with strict data-quality standards.',
+      'Coordinated background checks and joining formalities with internal teams.',
+      'Assisted engagement programs and performance documentation to improve retention.',
     ],
   },
   {
-    role: 'Associate Software Engineer',
-    company: 'Coditas Solutions LLP',
-    link: 'https://coditas.com',
-    period: 'Jan 2022 – Sep 2023',
-    location: 'Pune, India',
-    summary:
-      'Built and maintained backend APIs and services in agile teams, collaborating cross-functionally to ship production-ready features.',
+    role: 'Talent Specialist',
+    company: 'Collabera',
+    link: 'https://www.collabera.com',
+    period: 'Oct 2022 – Feb 2023',
+    location: 'Vadodara, India',
+    summary: 'Supported recruitment operations and onboarding documentation across multiple regions.',
     points: [
-      'Designed RESTful APIs integrating external systems and services.',
-      'Applied clean code and design patterns, cutting application load time by ~60%.',
-      'Implemented authentication/authorization with Spring Security and API-gateway routing.',
-      'Supported CI/CD pipelines and deployments alongside DevOps teams.',
+      'Supported recruitment operations and onboarding documentation across regions.',
+      'Managed candidate screening and background-validation workflows through the ATS.',
+      'Built Excel trackers to monitor hiring and verification progress.',
+    ],
+  },
+  {
+    role: 'Human Resource Intern',
+    company: 'Mars Exploration Aeronautical Ltd',
+    link: '#',
+    period: 'Mar 2022 – Apr 2022',
+    location: 'Remote',
+    summary: 'Supported recruitment, onboarding, and employee communications.',
+    points: [
+      'Supported recruitment, onboarding, and employee communications.',
+      'Generated HR reports and dashboards; scheduled interviews and maintained candidate records.',
     ],
   },
 ];
 
+// "Initiatives" — reframed from software projects to HR programs Nandini has led.
 export const projects = [
   {
-    image: 'enterprise-asset',
-    title: 'Enterprise Asset Management Platform',
-    domain: 'Oil & Gas',
-    role: 'Senior Developer',
-    outcome: 'Supports 1000+ daily asset transactions',
+    image: 'i9-compliance',
+    title: 'I-9 & E-Verify Compliance Program',
+    domain: 'Employment Verification',
+    role: 'HR Operations Associate',
+    outcome: '200+ monthly verifications at 100% compliance',
     featured: true,
     summary:
-      'Enterprise-grade platform to manage asset reliability and integrity, integrating SAP APM capabilities and complex integrity calculations for high-volume operational data.',
+      'Built and ran a high-volume US employment-eligibility verification workflow in Workday — from document validation to E-Verify case resolution — kept fully aligned with USCIS and DHS rules.',
     stats: [
-      { value: '95%', label: 'sprint delivery consistency' },
-      { value: '~40%', label: 'calculation accuracy gain' },
-      { value: '~30%', label: 'faster data queries' },
+      { value: '200+', label: 'I-9s per month' },
+      { value: '100%', label: 'USCIS/DHS compliance' },
+      { value: '0', label: 'audit findings' },
     ],
     highlights: [
-      'Configurable, rule-based business workflows',
-      'Integrity calcs: TMIN, MAWP & corrosion rate',
-      'Enterprise integrations for data consistency',
-      'Optimized performance & memory usage',
+      'Workday I-9 processing for new hires & rehires',
+      'E-Verify TNC/FAN resolution within federal timelines',
+      'List A/B/C document validation',
+      'Multi-state remote-hire verification',
     ],
-    tech: ['Java', 'Spring Boot', 'Spring Security', 'SAP HANA', 'CDS', 'OData', 'OpenText', 'SAP BTP', 'CAP', 'REST API'],
+    tools: ['Workday', 'E-Verify', 'USCIS/DHS', 'I-9'],
   },
   {
-    image: 'workforce-payroll',
-    title: 'Workforce & Payroll Management System',
-    domain: 'Hospitality',
-    role: 'Software Engineer',
-    outcome: 'Automated payroll across multiple branches',
+    image: 'global-onboarding',
+    title: 'Global Onboarding & Background Verification',
+    domain: 'HR Operations',
+    role: 'HR Coordinator',
+    outcome: '100% audit-ready documentation',
     summary:
-      'Workforce and operations platform for hospitality businesses, automating scheduling, attendance, payroll, and multi-branch coordination.',
+      'Standardized onboarding and background verification for US and India hires and contractors, tightening SLA adherence and the candidate experience.',
     highlights: [
-      'Shift scheduling & multi-branch coordination',
-      'Real-time attendance validation',
-      'Automated payroll & invoice generation',
-      'Reduced manual operational errors',
+      'End-to-end global onboarding',
+      'HireRight background verification',
+      'Work-authorization documentation',
+      'SLA tracking across HR systems',
     ],
-    tech: ['Java', 'Spring Boot', 'MySQL', 'Spring Security', 'JWT', 'AWS', 'REST API', 'GraphQL', 'Staffology'],
+    tools: ['HireRight', 'HRMS', 'Trackers', 'Excel'],
   },
   {
-    image: 'healthcare-saas',
-    title: 'Secure Healthcare SaaS Platform',
-    domain: 'Healthcare',
-    role: 'Software Engineer',
-    outcome: 'Multi-tenant SaaS with monetised file access',
+    image: 'hr-analytics',
+    title: 'HR Analytics & Reporting Dashboards',
+    domain: 'HR Analytics',
+    role: 'HR Analyst',
+    outcome: 'Faster, data-driven HR decisions',
     summary:
-      'SaaS medical imaging and file-management platform with monetised downloads, secure storage, and multi-tenant, role-based access.',
+      'Designed Power BI and Excel dashboards to track engagement, SLAs, and verification KPIs — turning raw HR data into clear, actionable reporting.',
     highlights: [
-      'File monetisation & configurable pricing',
-      'Centralised storage for 3D scans & records',
-      'Role-based access & subscription plans',
-      'Admin controls for pricing & organisations',
+      'Power BI HR dashboards',
+      'Pivot-table reporting & data validation',
+      'KPI & SLA monitoring',
+      'Data visualization for stakeholders',
     ],
-    tech: ['Java', 'Spring Boot', 'PostgreSQL', 'Microservices', 'RabbitMQ', 'Stripe', 'Box API', 'AWS'],
+    tools: ['Power BI', 'Excel', 'KPI Tracking'],
   },
   {
-    image: 'interview-scheduler',
-    title: 'Interview Scheduling & Coordination Platform',
-    domain: 'HR & Recruitment',
-    role: 'Associate Software Engineer',
-    outcome: 'Streamlined end-to-end interview coordination',
+    image: 'hr-automation',
+    title: 'HR Workflow Automation',
+    domain: 'Process Improvement',
+    role: 'HR Operations',
+    outcome: 'Reduced manual effort and errors',
     summary:
-      'Interview scheduling system that streamlines recruitment with candidate slot booking, tracking dashboards, and evaluation workflows.',
+      'Automated repetitive HR and TA tasks using Google Apps Script, Zapier / Make, and AI tools — streamlining reporting and case documentation.',
     highlights: [
-      'Employee-driven candidate slot booking',
-      'TA dashboards for interview tracking',
-      'Evaluation & feedback workflows',
-      'Improved recruitment efficiency',
+      'Google Workspace / Apps Script automation',
+      'Zapier / Make integrations',
+      'AI-assisted case documentation (NotebookLM)',
+      'Automated reporting',
     ],
-    tech: ['Java', 'Spring Boot', 'MySQL', 'Spring Cloud', 'Liquibase', 'REST API', 'Google Services'],
+    tools: ['Google Apps Script', 'Zapier', 'Make', 'NotebookLM'],
   },
   {
-    image: 'learning-platform',
-    title: 'Learning & Development Platform',
-    domain: 'HR & Training',
-    role: 'Associate Software Engineer',
-    outcome: 'Full intern lifecycle & training management',
+    image: 'employee-records',
+    title: 'Employee Data & Records Management',
+    domain: 'HR Compliance',
+    role: 'HR Executive',
+    outcome: 'Audit-grade data accuracy',
     summary:
-      'Platform to streamline learning & development workflows: intern lifecycle management, mentor mapping, and batch-level training.',
+      'Maintained accurate, confidential employee records and processed HR transactions — attendance, timesheets, and exits — to strict data-quality standards.',
     highlights: [
-      'Intern lifecycle management',
-      'Daily performance tracking & mentor mapping',
-      'Batch-level training organisation',
-      'Reporting & analytics',
+      'Employee data accuracy & confidentiality',
+      'HR transactions (attendance, exits)',
+      'Audit file maintenance',
+      'Joining & exit formalities',
     ],
-    tech: ['Java', 'Spring Boot', 'MongoDB', 'Spring Data Mongo', 'Hibernate', 'REST API'],
+    tools: ['HRMS', 'MS Office', 'SharePoint'],
   },
 ];
 
 export const education = {
-  degree: 'B.Tech in Computer Science and Engineering',
-  school: 'IES Institute of Technology and Management (RGPV)',
-  period: 'Aug 2018 – Jul 2022',
-  location: 'Bhopal, MP, India',
+  degree: 'B.Sc in Biotechnology',
+  school: 'Sarojini Naidu Govt. Girls PG Autonomous College',
+  period: '2019 – 2021',
+  location: 'India',
 };
 
+// Repurposed as professional certifications (rendered under "Certifications").
 export const awards = [
-  { title: 'Academic Best Performer', org: 'IES University, Bhopal', date: 'May 2022' },
-  { title: 'Star Achiever', org: 'IES University, Bhopal', date: 'Feb 2020' },
-  { title: 'Star Achiever', org: 'IES University, Bhopal', date: 'Feb 2019' },
+  { title: 'Advanced Certification in Strategic HR & Analytics', org: 'Expertrons · IIT Guwahati', date: '2023' },
+  { title: 'SuccessFactors Employee Central — Complete Course', org: 'Udemy', date: '2023' },
+  { title: 'HIPAA Business Associate Certification', org: 'HIPAA', date: '2023' },
+  { title: 'Diploma in Computer Application', org: 'MCU', date: '2020' },
 ];
 
-export const languages = ['English', 'Hindi', 'Bhojpuri'];
+// TODO: adjust to Nandini's actual spoken languages if different.
+export const languages = ['English', 'Hindi'];
 
 export const services = [
   {
-    icon: 'server',
-    title: 'Backend Development',
-    body: 'Scalable Spring Boot microservices, secure REST & GraphQL APIs, and performance-tuned, database-driven systems built to last.',
-    includes: ['Microservices & REST/GraphQL APIs', 'Auth & security (JWT, Spring Security)', 'Database design & optimization'],
+    icon: 'user-check',
+    title: 'Onboarding & Verification',
+    body: 'End-to-end onboarding with background checks, work authorization, and I-9 / E-Verify handled accurately and compliantly.',
+    includes: ['Global onboarding (US & India)', 'Background verification (HireRight)', 'I-9 & E-Verify processing'],
   },
   {
-    icon: 'plug',
-    title: 'System & API Integration',
-    body: 'Connect your product to the services it depends on — payments, storage, payroll, and enterprise platforms — reliably.',
-    includes: ['Stripe, Box, Staffology, OpenText', 'SAP S/4HANA & SAP HANA', 'Event-driven with Kafka / RabbitMQ'],
+    icon: 'shield-check',
+    title: 'HR Compliance & Audit',
+    body: 'Audit-ready HR processes and documentation aligned with USCIS, DHS, and HIPAA standards.',
+    includes: ['Work-authorization management', 'Audit readiness & record-keeping', 'Confidential data handling'],
   },
   {
-    icon: 'cloud',
-    title: 'Cloud & DevOps',
-    body: 'Ship and scale on AWS with containerization and automated pipelines for production-grade reliability.',
-    includes: ['AWS (EC2, S3, RDS, CloudFront)', 'Docker & Kubernetes', 'CI/CD with Jenkins'],
+    icon: 'bar-chart-3',
+    title: 'HR Analytics & Reporting',
+    body: 'Dashboards and reporting that turn HR data into clear KPIs, SLA tracking, and better decisions.',
+    includes: ['Power BI dashboards', 'Excel reporting & validation', 'KPI & SLA monitoring'],
   },
   {
-    icon: 'users',
-    title: 'Consulting & Mentoring',
-    body: 'Architecture reviews, performance audits, and hands-on mentoring to level up your codebase and your team.',
-    includes: ['Architecture & code reviews', 'Performance & memory tuning', 'Team mentoring & best practices'],
+    icon: 'workflow',
+    title: 'HR Automation',
+    body: 'Streamlined HR and TA workflows using automation and AI tools to cut manual effort and errors.',
+    includes: ['Google Apps Script automation', 'Zapier / Make integrations', 'AI-assisted documentation'],
   },
 ];
 
 // Work availability, surfaced in the Services CTA.
-export const availability = 'Available for full-time roles and freelance / contract work.';
+export const availability = 'Open to HR Operations, compliance, and people-analytics roles — full-time or contract.';

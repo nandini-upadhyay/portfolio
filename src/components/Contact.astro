@@ -5,25 +5,22 @@ import { site } from '../data/site';
 
 const socials = [
   { name: 'linkedin', label: 'LinkedIn', href: site.socials.linkedin },
-  { name: 'github', label: 'GitHub', href: site.socials.github },
-  { name: 'youtube', label: 'YouTube', href: site.socials.youtube },
-  { name: 'instagram', label: 'Instagram', href: site.socials.instagram },
-  { name: 'calendar-clock', label: 'Topmate', href: site.socials.topmate },
+  { name: 'mail', label: 'Email', href: site.socials.email },
 ];
 ---
 
 <section id="contact" class="mx-auto max-w-6xl px-6 py-24">
   <SectionHeading
     eyebrow="Contact"
-    title="Let's build something"
-    subtitle="Open to backend-focused, integration-heavy, or full-stack projects. Drop me a message."
+    title="Let's connect"
+    subtitle="Open to HR Operations, compliance, and people-analytics roles — or just a conversation about talent. Drop me a message."
   />
 
   <div class="grid gap-10 md:grid-cols-2 md:gap-12">
     <!-- Left: info -->
     <div data-reveal class="space-y-6">
       <p class="text-slate-600 dark:text-slate-400">
-        Whether it's a collaboration, a role, or just a technical conversation — I'd love to hear from you. 👋
+        Whether it's a role, a consulting engagement, or just a conversation about people and compliance — I'd love to hear from you. 👋
       </p>
 
       <a
@@ -114,7 +111,7 @@ const socials = [
           id="message"
           name="message"
           rows="5"
-          placeholder="Tell me about your project..."
+          placeholder="Tell me about your team or role..."
           required
           class="w-full resize-y rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 dark:border-line dark:bg-ink"
         ></textarea>

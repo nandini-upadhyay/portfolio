@@ -1,8 +1,8 @@
 {
-  "name": "deepak-kumar-portfolio",
+  "name": "nandini-upadhyay-portfolio",
   "type": "module",
-  "version": "2.0.0",
-  "description": "Personal portfolio of Deepak Kumar, Senior Software Developer.",
+  "version": "1.0.0",
+  "description": "Personal portfolio of Nandini Upadhyay, HR Operations Specialist.",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
