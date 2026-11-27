@@ -39,8 +39,8 @@ export function resumeHref(base: string): string {
 
 export const nav = [
   { label: 'About', href: '#about' },
-  { label: 'Expertise', href: '#skills' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Expertise', href: '#skills' },
   { label: 'Initiatives', href: '#projects' },
   { label: 'Services', href: '#services' },
   { label: 'Education', href: '#education' },

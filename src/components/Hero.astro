@@ -1,12 +1,19 @@
 ---
 import { Icon } from 'astro-icon/components';
-import { site, resumeHref } from '../data/site';
+import { site, resumeHref, metrics } from '../data/site';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const resume = resumeHref(base);
+// Initials for the profile card avatar.
+const initials = site.name
+  .split(' ')
+  .map((w) => w[0])
+  .join('')
+  .slice(0, 2)
+  .toUpperCase();
 ---
 
-<section class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pt-24 pb-16">
+<section class="relative flex min-h-screen items-center overflow-hidden px-6 pt-28 pb-16">
   <!-- Backdrop -->
   <div class="pointer-events-none absolute inset-0 -z-10 bg-grid"></div>
   <div
@@ -18,94 +25,135 @@ const resume = resumeHref(base);
   >
   </div>
 
-  <div class="mx-auto max-w-4xl text-center">
-    <p
-      data-reveal
-      class="mb-6 inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/60 px-4 py-1.5 text-sm font-medium text-slate-600 backdrop-blur dark:border-line dark:bg-surface/60 dark:text-slate-300"
-    >
-      <span class="relative flex h-2 w-2">
-        <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-75"></span>
-        <span class="relative inline-flex h-2 w-2 rounded-full bg-green-500"></span>
-      </span>
-      Open to HR Operations & compliance roles
-    </p>
-
-    <h1
-      data-reveal
-      style="--reveal-delay:80ms"
-      class="text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-6xl"
-    >
-      Hi, I'm <span class="gradient-text">Nandini Upadhyay</span>
-    </h1>
-
-    <p
-      data-reveal
-      style="--reveal-delay:160ms"
-      class="mx-auto mt-4 max-w-2xl text-lg font-medium text-slate-500 dark:text-slate-400"
-    >
-      {site.role} · {site.tagline}
-    </p>
-
-    <p
-      data-reveal
-      style="--reveal-delay:220ms"
-      class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-400"
-    >
-      I support <span class="font-semibold text-slate-900 dark:text-white">global onboarding, background
-      verification, and I-9 / E-Verify compliance</span> across the US and India — keeping documentation
-      <span class="font-semibold text-slate-900 dark:text-white">accurate, confidential, and audit-ready</span>,
-      backed by Power BI and Excel analytics.
-    </p>
-
-    <div data-reveal style="--reveal-delay:300ms" class="mt-9 flex flex-wrap justify-center gap-3">
-      <a
-        href="#projects"
-        class="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-glow transition-transform hover:-translate-y-0.5 hover:bg-brand-500"
+  <div class="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
+    <!-- Left: intro -->
+    <div class="text-center md:text-left">
+      <p
+        data-reveal
+        class="mb-6 inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/60 px-4 py-1.5 text-sm font-medium text-slate-600 backdrop-blur dark:border-line dark:bg-surface/60 dark:text-slate-300"
       >
-        View My Work
-        <Icon name="lucide:arrow-down" class="h-4 w-4" />
-      </a>
-      <a
-        href={resume}
-        data-resume
-        data-track="resume"
-        download={site.resumeDownloadName}
-        class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-500 hover:text-brand-600 md:hidden dark:border-line dark:text-slate-200 dark:hover:text-white"
+        <span class="relative flex h-2 w-2">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-75"></span>
+          <span class="relative inline-flex h-2 w-2 rounded-full bg-green-500"></span>
+        </span>
+        Open to HR Operations & compliance roles
+      </p>
+
+      <h1
+        data-reveal
+        style="--reveal-delay:80ms"
+        class="text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl"
       >
-        <Icon name="lucide:download" class="h-4 w-4" />
-        Resume
-      </a>
-      <a
-        href="#contact"
-        class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-500 hover:text-brand-600 dark:border-line dark:text-slate-200 dark:hover:text-white"
+        Hi, I'm <span class="gradient-text">Nandini Upadhyay</span>
+      </h1>
+
+      <p
+        data-reveal
+        style="--reveal-delay:160ms"
+        class="mx-auto mt-4 max-w-xl text-lg font-medium text-slate-500 md:mx-0 dark:text-slate-400"
       >
-        Let's Connect
-      </a>
+        {site.role} · {site.tagline}
+      </p>
+
+      <p
+        data-reveal
+        style="--reveal-delay:220ms"
+        class="mx-auto mt-6 max-w-xl text-base leading-relaxed text-slate-600 md:mx-0 dark:text-slate-400"
+      >
+        I support <span class="font-semibold text-slate-900 dark:text-white">global onboarding, background
+        verification, and I-9 / E-Verify compliance</span> across the US and India — keeping documentation
+        <span class="font-semibold text-slate-900 dark:text-white">accurate, confidential, and audit-ready</span>,
+        backed by Power BI and Excel analytics.
+      </p>
+
+      <div data-reveal style="--reveal-delay:300ms" class="mt-9 flex flex-wrap justify-center gap-3 md:justify-start">
+        <a
+          href="#experience"
+          class="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-glow transition-transform hover:-translate-y-0.5 hover:bg-brand-500"
+        >
+          View My Work
+          <Icon name="lucide:arrow-down" class="h-4 w-4" />
+        </a>
+        <a
+          href={resume}
+          data-resume
+          data-track="resume"
+          download={site.resumeDownloadName}
+          class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-500 hover:text-brand-600 dark:border-line dark:text-slate-200 dark:hover:text-white"
+        >
+          <Icon name="lucide:download" class="h-4 w-4" />
+          Resume
+        </a>
+        <a
+          href="#contact"
+          class="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-500 hover:text-brand-600 dark:border-line dark:text-slate-200 dark:hover:text-white"
+        >
+          Let's Connect
+        </a>
+      </div>
+
+      <div data-reveal style="--reveal-delay:380ms" class="mt-10 flex items-center justify-center gap-4 md:justify-start">
+        <a
+          href={site.socials.linkedin}
+          target="_blank"
+          rel="noopener"
+          aria-label="LinkedIn"
+          data-track="linkedin"
+          class="text-slate-400 transition-colors hover:text-brand-600 dark:hover:text-white"
+        >
+          <Icon name="lucide:linkedin" class="h-5 w-5" />
+        </a>
+        <a
+          href={site.socials.email}
+          aria-label="Email"
+          data-track="email"
+          class="text-slate-400 transition-colors hover:text-brand-600 dark:hover:text-white"
+        >
+          <Icon name="lucide:mail" class="h-5 w-5" />
+        </a>
+        <span class="inline-flex items-center gap-1.5 text-sm text-slate-400">
+          <Icon name="lucide:map-pin" class="h-4 w-4" />
+          {site.location}
+        </span>
+      </div>
     </div>
 
-    <div data-reveal style="--reveal-delay:380ms" class="mt-10 flex items-center justify-center gap-4">
-      <a
-        href={site.socials.linkedin}
-        target="_blank"
-        rel="noopener"
-        aria-label="LinkedIn"
-        data-track="linkedin"
-        class="text-slate-400 transition-colors hover:text-brand-600 dark:hover:text-white"
+    <!-- Right: profile + stats card -->
+    <div data-reveal style="--reveal-delay:260ms" class="flex justify-center md:justify-end">
+      <div
+        class="relative w-full max-w-sm rounded-3xl border border-slate-200 bg-white/80 p-7 shadow-glow-lg backdrop-blur dark:border-line dark:bg-surface/70"
       >
-        <Icon name="lucide:linkedin" class="h-5 w-5" />
-      </a>
-      <a
-        href={site.socials.email}
-        aria-label="Email"
-        data-track="email"
-        class="text-slate-400 transition-colors hover:text-brand-600 dark:hover:text-white"
-      >
-        <Icon name="lucide:mail" class="h-5 w-5" />
-      </a>
-      <span class="inline-flex items-center gap-1.5 text-sm text-slate-400">
-        <Icon name="lucide:map-pin" class="h-4 w-4" />
-        {site.location}
-      </span>
+        <div
+          class="mx-auto grid h-20 w-20 place-items-center rounded-2xl bg-gradient-to-br from-brand-600 to-accent-500 text-2xl font-black text-white shadow-glow"
+        >
+          {initials}
+        </div>
+        <p class="mt-4 text-center text-lg font-bold">{site.name}</p>
+        <p class="text-center text-sm font-medium text-brand-600 dark:text-brand-400">{site.role}</p>
+
+        <div class="mt-6 grid grid-cols-2 gap-3">
+          {
+            metrics.map((m) => (
+              <div class="rounded-xl border border-slate-200 bg-white/70 p-3 text-center dark:border-line dark:bg-ink/40">
+                <p
+                  class="counter text-xl font-extrabold text-brand-600 dark:text-brand-400"
+                  data-target={m.target}
+                  data-prefix={m.prefix ?? ''}
+                  data-suffix={m.suffix ?? ''}
+                >
+                  {m.prefix ?? ''}0{m.suffix ?? ''}
+                </p>
+                <p class="mt-1 text-[11px] leading-tight text-slate-500 dark:text-slate-400">{m.label}</p>
+              </div>
+            ))
+          }
+        </div>
+
+        <div class="mt-5 flex items-center justify-center gap-1.5 border-t border-slate-100 pt-4 text-xs text-slate-500 dark:border-line dark:text-slate-400">
+          <Icon name="lucide:map-pin" class="h-4 w-4 text-brand-500" />
+          {site.location}
+        </div>
+      </div>
     </div>
   </div>
 
@@ -117,3 +165,43 @@ const resume = resumeHref(base);
     <Icon name="lucide:chevrons-down" class="h-6 w-6 animate-bounce" />
   </a>
 </section>
+
+<script>
+  // Count-up for the hero stat tiles when they scroll into view (fires on load
+  // since the hero is visible immediately).
+  const counters = document.querySelectorAll<HTMLElement>('.counter');
+  const animate = (el: HTMLElement) => {
+    const target = Number(el.dataset.target ?? 0);
+    const prefix = el.dataset.prefix ?? '';
+    const suffix = el.dataset.suffix ?? '';
+    const duration = 1400;
+    const start = performance.now();
+    const step = (now: number) => {
+      const p = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = prefix + Math.round(target * eased).toLocaleString() + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animate(entry.target as HTMLElement);
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.5 },
+    );
+    counters.forEach((c) => io.observe(c));
+  } else {
+    counters.forEach((c) => {
+      const el = c as HTMLElement;
+      el.textContent = (el.dataset.prefix ?? '') + el.dataset.target + (el.dataset.suffix ?? '');
+    });
+  }
+</script>
