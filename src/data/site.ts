@@ -26,6 +26,13 @@ export const site = {
     email: 'mailto:nandiniupadhyayknw2@gmail.com',
     linkedin: 'https://www.linkedin.com/in/nandini-upadhyay-5708771b8',
   },
+  // "Developed by" credit shown in the footer. `url` is the PUBLIC LinkedIn
+  // company page (not the admin dashboard link). TODO: set `name` to the studio's
+  // display name.
+  developer: {
+    name: 'Your Studio',
+    url: 'https://www.linkedin.com/company/145477637/',
+  },
 };
 
 // Resolve the resume link. This ALWAYS returns the static copy in /public so the
