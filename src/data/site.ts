@@ -4,7 +4,7 @@ export const site = {
   name: 'Nandini Upadhyay',
   role: 'HR Operations Specialist',
   tagline: 'Global Onboarding · Background Verification · I-9 Compliance · HR Analytics',
-  location: 'Pune, India',
+  location: 'Mumbai, Maharashtra',
   email: 'nandiniupadhyayknw2@gmail.com',
   // Resume fallback in /public — used for local dev and as the seed uploaded to the Worker.
   // In production the live resume is served by the Worker ("/resume"), so it can be
@@ -30,8 +30,8 @@ export const site = {
   // company page (not the admin dashboard link). TODO: set `name` to the studio's
   // display name.
   developer: {
-    name: 'Your Studio',
-    url: 'https://www.linkedin.com/company/145477637/',
+    name: 'SoneWave Tech Lab',
+    url: 'https://www.linkedin.com/company/sonewave-tech-lab',
   },
 };
 
