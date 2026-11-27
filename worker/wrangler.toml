@@ -8,7 +8,7 @@ compatibility_date = "2024-11-06"
 crons = ["0 3 * * *"]  # 03:00 UTC daily
 
 # Non-secret config. RESUME_FILENAME is the ONE place the generalized download
-# name lives — change it here to rename the resume everyone downloads.
+# name lives - change it here to rename the resume everyone downloads.
 [vars]
 RESUME_FILENAME = "Nandini_HR_Resume.pdf"  # TODO: set to Nandini's resume download name
 RESUME_OBJECT_KEY = "resume.pdf"
@@ -19,7 +19,7 @@ SESSION_TTL_SECONDS = "28800"
 # never here. The lead is always stored in D1 regardless; email is best-effort.
 
 # Analytics (SQLite). Fill database_id after `wrangler d1 create nandini_analytics`.
-# TODO: this MUST be Nandini's own D1 database — do not reuse another site's id.
+# TODO: this MUST be Nandini's own D1 database - do not reuse another site's id.
 [[d1_databases]]
 binding = "DB"
 database_name = "nandini_analytics"
@@ -28,7 +28,7 @@ database_id = ""
 # The resume PDF is stored as a BLOB in D1 (table `assets`), so no R2 bucket is needed.
 
 # Admin login sessions. Fill id after `wrangler kv namespace create SESSIONS`.
-# TODO: this MUST be Nandini's own KV namespace — do not reuse another site's id.
+# TODO: this MUST be Nandini's own KV namespace - do not reuse another site's id.
 [[kv_namespaces]]
 binding = "SESSIONS"
 id = ""

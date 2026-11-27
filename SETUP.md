@@ -48,7 +48,7 @@ set **Source** to the `gh-pages` branch (or GitHub Actions).
 
 ## ⭐ 4. Replace the resume & favicons
 
-- `public/resume.pdf` — currently Nandini's resume (already copied in). Replace to update.
+- `public/resume.pdf` - currently Nandini's resume (already copied in). Replace to update.
 - Favicons in `public/` (`favicon*.png`, `apple-touch-icon.png`, `android-chrome-*.png`)
   are still the template's. Regenerate at e.g. <https://realfavicongenerator.net> if desired.
 
@@ -64,14 +64,14 @@ PNGs in that folder named to match each `image` key in `src/data/site.ts`
 
 ## Cloudflare Worker backend (optional)
 
-The site runs fully without this — the resume falls back to `public/resume.pdf`
+The site runs fully without this - the resume falls back to `public/resume.pdf`
 and analytics/contact beacons are skipped while `workerUrl` contains `CHANGE-ME`.
 To enable it (needs a free Cloudflare account):
 
 ### 6. Provision Nandini's OWN resources
 
 > ⚠️ `worker/wrangler.toml` ships with **blank** `database_id` and KV `id` on
-> purpose. Never reuse someone else's — it would mix data. Create fresh ones:
+> purpose. Never reuse someone else's - it would mix data. Create fresh ones:
 
 ```bash
 cd worker
@@ -115,7 +115,7 @@ curl -sI https://<worker-url>/health        # → 200
 
 ---
 
-## Content — where to edit
+## Content - where to edit
 
 Everything visible is in **`src/data/site.ts`**: identity, metrics, expertise,
 experience, initiatives, services, education, certifications. Section labels that

@@ -36,7 +36,7 @@ jobs:
         run: npm run build
 
       # Publish the built output to the gh-pages branch.
-      # GitHub Pages then serves it directly (no Jekyll — .nojekyll is included).
+      # GitHub Pages then serves it directly (no Jekyll - .nojekyll is included).
       - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:

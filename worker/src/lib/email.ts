@@ -18,7 +18,7 @@ export interface LeadEmail {
 //     exposed in the client bundle or the repo;
 //   - the outbound call is HTTPS with an 8s timeout so a slow upstream can't hang
 //     the request.
-// Best-effort: returns true only on a 2xx + {success:"true"} response; never throws —
+// Best-effort: returns true only on a 2xx + {success:"true"} response; never throws -
 // the lead is already durably stored in D1 before this runs.
 export async function sendLeadEmail(env: Env, lead: LeadEmail): Promise<boolean> {
   const code = env.FORMSUBMIT_CODE;

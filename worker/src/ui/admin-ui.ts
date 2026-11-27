@@ -1,7 +1,7 @@
 // Self-contained HTML served by the Worker itself, so the admin page, its login
-// POST, and all /admin/api/* calls are same-origin — SameSite=Strict cookies work.
+// POST, and all /admin/api/* calls are same-origin - SameSite=Strict cookies work.
 //
-// Design: SaaS-style dashboard — left sidebar nav, top bar, light/dark toggle,
+// Design: SaaS-style dashboard - left sidebar nav, top bar, light/dark toggle,
 // compact "data-dense" layout. Charts use Chart.js (CDN) for the trend line and
 // device/browser/OS doughnuts; ranked top-N lists stay hand-rolled CSS bars; the
 // hour×day heatmap stays hand-rolled. Theming is driven by CSS custom properties
@@ -100,7 +100,7 @@ const ICON = {
 };
 
 // Client-side dashboard logic. Written with string concatenation and single
-// quotes only — NO backticks and NO ${ } — so it can live inside the dashboardPage
+// quotes only - NO backticks and NO ${ } - so it can live inside the dashboardPage
 // template literal without being interpolated.
 const DASHBOARD_JS = `
 (function(){
@@ -679,7 +679,7 @@ ${BASE_CSS}
             <h2>Leads <span class="badge" id="leads-badge" style="display:none"></span></h2>
             <button class="btn ghost" id="leads-seen-btn" type="button">Mark all read</button>
           </div>
-          <p class="muted" style="margin:-4px 0 12px">Every contact-form submission is stored here — <b id="leads-total">-</b> total. You're emailed too, but this list never misses one.</p>
+          <p class="muted" style="margin:-4px 0 12px">Every contact-form submission is stored here - <b id="leads-total">-</b> total. You're emailed too, but this list never misses one.</p>
           <div class="leads-list" id="leads-list"><p class="muted">Loading…</p></div>
         </section>
       </section>

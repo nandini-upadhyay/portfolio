@@ -6,7 +6,7 @@ export const site = {
   tagline: 'Global Onboarding · Background Verification · I-9 Compliance · HR Analytics',
   location: 'Mumbai, Maharashtra',
   email: 'nandiniupadhyayknw2@gmail.com',
-  // Resume fallback in /public — used for local dev and as the seed uploaded to the Worker.
+  // Resume fallback in /public - used for local dev and as the seed uploaded to the Worker.
   // In production the live resume is served by the Worker ("/resume"), so it can be
   // re-uploaded from the admin panel without a redeploy.
   resumeUrl: 'resume.pdf',
@@ -21,7 +21,7 @@ export const site = {
   // TODO: set to https://<nandini-github-username>.github.io/<repo-name>
   url: 'https://CHANGE-ME.github.io/nandini-portfolio',
   description:
-    'Detail-oriented HR Operations Specialist with 3.5+ years supporting global onboarding, background verification, and I-9/E-Verify compliance across the US & India — with strong HR analytics in Power BI and Excel.',
+    'Detail-oriented HR Operations Specialist with 3.5+ years supporting global onboarding, background verification, and I-9/E-Verify compliance across the US & India - with strong HR analytics in Power BI and Excel.',
   socials: {
     email: 'mailto:nandiniupadhyayknw2@gmail.com',
     linkedin: 'https://www.linkedin.com/in/nandini-upadhyay-5708771b8',
@@ -65,7 +65,7 @@ export const whatIBuild = [
   {
     icon: 'user-check',
     title: 'Onboarding & Verification',
-    body: 'End-to-end global onboarding — background checks, work authorization, and I-9 / E-Verify processing handled accurately and on time.',
+    body: 'End-to-end global onboarding - background checks, work authorization, and I-9 / E-Verify processing handled accurately and on time.',
   },
   {
     icon: 'shield-check',
@@ -139,7 +139,7 @@ export const skillGroups = [
 
 export const experience = [
   {
-    role: 'HR Operations Associate — I-9 & Employment Verification',
+    role: 'HR Operations Associate - I-9 & Employment Verification',
     company: 'Tata Consultancy Services (TCS)',
     link: 'https://www.tcs.com',
     period: 'Dec 2025 – Present',
@@ -148,7 +148,7 @@ export const experience = [
       'Processing US employment-eligibility verification at scale (on payroll with Tekskills Inc.), maintaining full federal compliance across a high-volume caseload.',
     points: [
       'Process 200+ Form I-9 verifications monthly in Workday for new hires and rehires at 100% USCIS/DHS compliance.',
-      'Create, monitor, and resolve E-Verify cases — handling TNCs and FANs within federal timelines.',
+      'Create, monitor, and resolve E-Verify cases - handling TNCs and FANs within federal timelines.',
       'Review and validate List A/B/C employment-eligibility documents for accuracy and authenticity.',
       'Process remote-hire I-9 verifications via authorized representatives across multi-state workforces.',
       'Support I-9 audit readiness, contributing to zero non-compliance findings in internal/external audits.',
@@ -212,7 +212,7 @@ export const experience = [
   },
 ];
 
-// "Initiatives" — reframed from software projects to HR programs Nandini has led.
+// "Initiatives" - reframed from software projects to HR programs Nandini has led.
 export const projects = [
   {
     image: 'i9-compliance',
@@ -222,7 +222,7 @@ export const projects = [
     outcome: '200+ monthly verifications at 100% compliance',
     featured: true,
     summary:
-      'Built and ran a high-volume US employment-eligibility verification workflow in Workday — from document validation to E-Verify case resolution — kept fully aligned with USCIS and DHS rules.',
+      'Built and ran a high-volume US employment-eligibility verification workflow in Workday - from document validation to E-Verify case resolution - kept fully aligned with USCIS and DHS rules.',
     stats: [
       { value: '200+', label: 'I-9s per month' },
       { value: '100%', label: 'USCIS/DHS compliance' },
@@ -259,7 +259,7 @@ export const projects = [
     role: 'HR Analyst',
     outcome: 'Faster, data-driven HR decisions',
     summary:
-      'Designed Power BI and Excel dashboards to track engagement, SLAs, and verification KPIs — turning raw HR data into clear, actionable reporting.',
+      'Designed Power BI and Excel dashboards to track engagement, SLAs, and verification KPIs - turning raw HR data into clear, actionable reporting.',
     highlights: [
       'Power BI HR dashboards',
       'Pivot-table reporting & data validation',
@@ -275,7 +275,7 @@ export const projects = [
     role: 'HR Operations',
     outcome: 'Reduced manual effort and errors',
     summary:
-      'Automated repetitive HR and TA tasks using Google Apps Script, Zapier / Make, and AI tools — streamlining reporting and case documentation.',
+      'Automated repetitive HR and TA tasks using Google Apps Script, Zapier / Make, and AI tools - streamlining reporting and case documentation.',
     highlights: [
       'Google Workspace / Apps Script automation',
       'Zapier / Make integrations',
@@ -291,7 +291,7 @@ export const projects = [
     role: 'HR Executive',
     outcome: 'Audit-grade data accuracy',
     summary:
-      'Maintained accurate, confidential employee records and processed HR transactions — attendance, timesheets, and exits — to strict data-quality standards.',
+      'Maintained accurate, confidential employee records and processed HR transactions - attendance, timesheets, and exits - to strict data-quality standards.',
     highlights: [
       'Employee data accuracy & confidentiality',
       'HR transactions (attendance, exits)',
@@ -312,7 +312,7 @@ export const education = {
 // Repurposed as professional certifications (rendered under "Certifications").
 export const awards = [
   { title: 'Advanced Certification in Strategic HR & Analytics', org: 'Expertrons · IIT Guwahati', date: '2023' },
-  { title: 'SuccessFactors Employee Central — Complete Course', org: 'Udemy', date: '2023' },
+  { title: 'SuccessFactors Employee Central - Complete Course', org: 'Udemy', date: '2023' },
   { title: 'HIPAA Business Associate Certification', org: 'HIPAA', date: '2023' },
   { title: 'Diploma in Computer Application', org: 'MCU', date: '2020' },
 ];
@@ -348,4 +348,4 @@ export const services = [
 ];
 
 // Work availability, surfaced in the Services CTA.
-export const availability = 'Open to HR Operations, compliance, and people-analytics roles — full-time or contract.';
+export const availability = 'Open to HR Operations, compliance, and people-analytics roles - full-time or contract.';

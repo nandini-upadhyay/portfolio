@@ -1,5 +1,5 @@
 // Generates branded cover images for the Initiatives section.
-// Original minimal line-icons on the site's teal→sky gradient (no text — the
+// Original minimal line-icons on the site's teal→sky gradient (no text - the
 // cards already render each title/domain). Run: `node scripts/gen-project-images.mjs`
 import sharp from 'sharp';
 import { fileURLToPath } from 'node:url';
@@ -9,34 +9,34 @@ const outDir = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'asset
 
 // Each icon is drawn in a 100×100 box, white strokes, centered in a glass tile.
 const icons = {
-  // Clipboard + check — I-9 / E-Verify compliance
+  // Clipboard + check - I-9 / E-Verify compliance
   'i9-compliance': `
     <rect x="26" y="12" width="48" height="76" rx="8"/>
     <rect x="40" y="6" width="20" height="14" rx="4"/>
     <path d="M35 46 L45 56 L66 33"/>
     <line x1="36" y1="68" x2="64" y2="68"/>
     <line x1="36" y1="79" x2="56" y2="79"/>`,
-  // Globe — global onboarding & verification
+  // Globe - global onboarding & verification
   'global-onboarding': `
     <circle cx="50" cy="50" r="38"/>
     <line x1="12" y1="50" x2="88" y2="50"/>
     <ellipse cx="50" cy="50" rx="16" ry="38"/>
     <path d="M18 32 Q50 44 82 32"/>
     <path d="M18 68 Q50 56 82 68"/>`,
-  // Bar chart — HR analytics & reporting
+  // Bar chart - HR analytics & reporting
   'hr-analytics': `
     <line x1="16" y1="86" x2="88" y2="86"/>
     <rect x="26" y="54" width="14" height="30" rx="2"/>
     <rect x="48" y="38" width="14" height="46" rx="2"/>
     <rect x="70" y="24" width="14" height="60" rx="2"/>`,
-  // Connected nodes — HR workflow automation
+  // Connected nodes - HR workflow automation
   'hr-automation': `
     <circle cx="24" cy="30" r="11"/>
     <circle cx="24" cy="72" r="11"/>
     <circle cx="76" cy="51" r="11"/>
     <path d="M35 34 L65 47"/>
     <path d="M35 68 L65 55"/>`,
-  // ID card — employee data & records
+  // ID card - employee data & records
   'employee-records': `
     <rect x="14" y="24" width="72" height="52" rx="8"/>
     <circle cx="37" cy="44" r="8"/>

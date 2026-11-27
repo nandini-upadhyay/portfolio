@@ -76,7 +76,7 @@ export async function handleContact(request: Request, env: Env, _ctx: ExecutionC
   const tags = parseTags(body.qs);
   const channel = classifyChannel(tags.source, null);
 
-  // 1) Durable record first — the lead must survive even if email fails.
+  // 1) Durable record first - the lead must survive even if email fails.
   const lead: LeadRow = {
     ts,
     name,

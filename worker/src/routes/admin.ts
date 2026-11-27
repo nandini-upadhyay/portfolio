@@ -109,7 +109,7 @@ async function getStats(env: Env, range: number) {
          FROM events WHERE event_type='pageview' AND ts >= ?
          GROUP BY country ORDER BY n DESC LIMIT 15`,
       ).bind(since),
-      // City / region (state) — from request.cf, only where Cloudflare resolves them.
+      // City / region (state) - from request.cf, only where Cloudflare resolves them.
       env.DB.prepare(
         `SELECT city, COUNT(*) AS n
          FROM events WHERE event_type='pageview' AND city IS NOT NULL AND city <> '' AND ts >= ?

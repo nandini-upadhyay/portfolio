@@ -36,7 +36,7 @@ for (const [name, size] of pngTargets) {
   console.log('wrote', name);
 }
 
-// Build favicon.ico (wraps 16px + 32px PNGs — ICO supports PNG payloads).
+// Build favicon.ico (wraps 16px + 32px PNGs - ICO supports PNG payloads).
 const imgs = await Promise.all([16, 32].map((s) => png(s).toBuffer().then((data) => ({ s, data }))));
 const header = Buffer.alloc(6);
 header.writeUInt16LE(0, 0); // reserved

@@ -113,7 +113,7 @@ export async function handleCollect(request: Request, env: Env, ctx: ExecutionCo
       if (stmts.length === 1) await stmts[0].run();
       else await env.DB.batch(stmts);
     } catch {
-      // Analytics is best-effort — never surface a failure to the beacon.
+      // Analytics is best-effort - never surface a failure to the beacon.
     }
   }
 

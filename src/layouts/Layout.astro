@@ -126,7 +126,7 @@ const jsonLd = {
       the links to its /resume endpoint (latest admin-uploaded PDF).
 
       The reachability probe fires ONLY when a visitor shows intent to use the
-      resume (hover / focus / tap), at most once per page — so the Worker is not
+      resume (hover / focus / tap), at most once per page - so the Worker is not
       pinged on every page view and we stay comfortably inside the free tier.
       Most visitors never trigger it. We probe /health, never /resume, because
       /resume logs a download event.
@@ -272,7 +272,7 @@ const jsonLd = {
           // 1) Pageview. `qs` carries any ?ref=/?aud= link tags for source attribution.
           send({ type: 'pageview', vid: vid, path: location.pathname, ref: document.referrer, qs: location.search });
 
-          // 2) Section engagement — one event per section, first time it's seen.
+          // 2) Section engagement - one event per section, first time it's seen.
           var seen = {};
           var queue = [];
           var flushTimer = null;
@@ -307,7 +307,7 @@ const jsonLd = {
             sections.forEach(function (el) { io2.observe(el); });
           }
 
-          // 3) CTA clicks — any element tagged with data-track fires a cta_click.
+          // 3) CTA clicks - any element tagged with data-track fires a cta_click.
           document.addEventListener(
             'click',
             function (e) {
@@ -322,7 +322,7 @@ const jsonLd = {
             true
           );
 
-          // 4) Scroll depth — fire once per 25/50/75/100% milestone.
+          // 4) Scroll depth - fire once per 25/50/75/100% milestone.
           var depthsSent = {};
           var pendingDepth = null;
           function onScroll() {

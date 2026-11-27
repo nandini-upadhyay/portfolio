@@ -13,14 +13,14 @@ const socials = [
   <SectionHeading
     eyebrow="Contact"
     title="Let's connect"
-    subtitle="Open to HR Operations, compliance, and people-analytics roles — or just a conversation about talent. Drop me a message."
+    subtitle="Open to HR Operations, compliance, and people-analytics roles - or just a conversation about talent. Drop me a message."
   />
 
   <div class="grid gap-10 md:grid-cols-2 md:gap-12">
     <!-- Left: info -->
     <div data-reveal class="space-y-6">
       <p class="text-slate-600 dark:text-slate-400">
-        Whether it's a role, a consulting engagement, or just a conversation about people and compliance — I'd love to hear from you. 👋
+        Whether it's a role, a consulting engagement, or just a conversation about people and compliance - I'd love to hear from you. 👋
       </p>
 
       <a
@@ -172,7 +172,7 @@ const socials = [
       const body = await res.json().catch(() => ({}));
       if (!res.ok || !body.ok) throw new Error(body.error || `Request failed (${res.status})`);
 
-      msg.textContent = "Thanks! Your message has been sent — I'll get back to you soon.";
+      msg.textContent = "Thanks! Your message has been sent - I'll get back to you soon.";
       msg.className = 'text-center text-sm text-green-600 dark:text-green-400';
       form.reset();
       // Analytics: record the conversion (best-effort).

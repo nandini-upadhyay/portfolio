@@ -55,7 +55,7 @@ export async function handleResume(request: Request, env: Env, _ctx: ExecutionCo
         region: ((cf.region as string) || '').slice(0, 80) || null,
       }).run();
     } catch {
-      // best-effort — don't block the download on a logging failure
+      // best-effort - don't block the download on a logging failure
     }
   }
 

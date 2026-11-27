@@ -2,9 +2,9 @@
 
 A small, free backend that sits alongside the static GitHub Pages portfolio and provides:
 
-- **Analytics collection** — page views, unique visitors, resume downloads, referrers, country, device/browser, and section engagement. Stored in **D1** (persistent).
-- **Secure admin dashboard** at `/admin` — single username/password login (session cookie), detailed analytics, **resume re-upload**, and a **reset** button.
-- **Resume hosting** at `/resume` — always serves the latest uploaded PDF, stored as a BLOB in **D1** (no R2 bucket needed), with a configurable download filename. The public site links here, so the resume can be replaced with no redeploy.
+- **Analytics collection** - page views, unique visitors, resume downloads, referrers, country, device/browser, and section engagement. Stored in **D1** (persistent).
+- **Secure admin dashboard** at `/admin` - single username/password login (session cookie), detailed analytics, **resume re-upload**, and a **reset** button.
+- **Resume hosting** at `/resume` - always serves the latest uploaded PDF, stored as a BLOB in **D1** (no R2 bucket needed), with a configurable download filename. The public site links here, so the resume can be replaced with no redeploy.
 
 The admin UI is served by the Worker itself, so login/session cookies are same-origin (`SameSite=Strict`) and secure.
 
@@ -15,7 +15,7 @@ The admin UI is served by the Worker itself, so login/session cookies are same-o
 | `POST /collect` | public | Analytics beacon ingest (CORS limited to the site). |
 | `GET /resume` | public | Serve latest resume PDF; logs a download. |
 | `GET /admin` | session | Login page or dashboard. |
-| `POST /admin/login` / `POST /admin/logout` | — / session | Auth. |
+| `POST /admin/login` / `POST /admin/logout` | - / session | Auth. |
 | `GET /admin/api/stats` | session | Aggregated analytics JSON. |
 | `POST /admin/api/resume` | session | Upload a new PDF. |
 | `POST /admin/api/reset` | session | Clear all analytics. |
@@ -68,6 +68,6 @@ analytics fall back gracefully until `workerUrl` is configured, so the Worker is
 
 > Note: `request.cf.country` is usually `undefined` under local Miniflare, so country shows as `XX` locally.
 
-## Secrets — never commit
+## Secrets - never commit
 
 `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH`, `SESSION_SECRET` live only in Cloudflare (via `wrangler secret put`) and in your local `.dev.vars` (gitignored). Only a PBKDF2 **hash** of the password is ever stored.

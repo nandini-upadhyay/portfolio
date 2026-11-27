@@ -1,4 +1,4 @@
-# Nandini Upadhyay — Portfolio
+# Nandini Upadhyay - Portfolio
 
 Personal portfolio of **Nandini Upadhyay**, HR Operations Specialist.
 Built with **Astro + Tailwind CSS v4** for performance, SEO, and maintainability,
@@ -7,12 +7,12 @@ resume upload, contact-form emails).
 
 ## Tech stack
 
-- **[Astro](https://astro.build)** — static site generation, near-zero client JS
+- **[Astro](https://astro.build)** - static site generation, near-zero client JS
 - **Tailwind CSS v4** (via `@tailwindcss/vite`)
-- **astro-icon** + Lucide — SVG icons inlined at build (no runtime icon JS)
-- **@astrojs/sitemap** — auto-generated sitemap
-- Astro `<Image>` — build-time image optimization
-- **Cloudflare Worker** (`worker/`) — D1 + KV backend (optional)
+- **astro-icon** + Lucide - SVG icons inlined at build (no runtime icon JS)
+- **@astrojs/sitemap** - auto-generated sitemap
+- Astro `<Image>` - build-time image optimization
+- **Cloudflare Worker** (`worker/`) - D1 + KV backend (optional)
 
 ## Project structure
 
@@ -29,7 +29,7 @@ worker/            # Cloudflare Worker backend (see worker/README.md)
 ```
 
 **To update content** (experience, initiatives, expertise, metrics, etc.), edit
-`src/data/site.ts` — components read from it.
+`src/data/site.ts` - components read from it.
 
 ## Commands
 
