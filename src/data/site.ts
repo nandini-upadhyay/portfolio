@@ -17,7 +17,7 @@ export const site = {
   // TODO: set to Nandini's deployed Worker URL after `wrangler deploy`.
   // While it still contains "CHANGE-ME" the site keeps working: the resume link
   // falls back to /public and analytics beacons are skipped.
-  workerUrl: 'https://CHANGE-ME.workers.dev',
+  workerUrl: 'https://portfolio.nandiniupadhyayknw2.workers.dev',
   url: 'https://nandini-upadhyay.github.io/portfolio',
   description:
     'Detail-oriented HR Operations Specialist with 3.5+ years supporting global onboarding, background verification, and I-9/E-Verify compliance across the US & India - with strong HR analytics in Power BI and Excel.',

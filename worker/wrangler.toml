@@ -1,4 +1,4 @@
-name = "nandini-portfolio"
+name = "portfolio"
 main = "src/index.ts"
 compatibility_date = "2024-11-06"
 
@@ -18,18 +18,18 @@ SESSION_TTL_SECONDS = "28800"
 # src/lib/email.ts). The destination identifier lives in the FORMSUBMIT_CODE secret,
 # never here. The lead is always stored in D1 regardless; email is best-effort.
 
-# Analytics (SQLite). Uncomment + fill database_id after `wrangler d1 create nandini_analytics`.
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "nandini_analytics"
-# database_id = ""
+# Analytics (SQLite). Nandini's own D1 database.
+[[d1_databases]]
+binding = "DB"
+database_name = "nandini_analytics"
+database_id = "4a1a77d5-cc36-46d2-b49e-4b6ee1208cfc"
 
 # The resume PDF is stored as a BLOB in D1 (table `assets`), so no R2 bucket is needed.
 
-# Admin login sessions. Uncomment + fill id after `wrangler kv namespace create SESSIONS`.
-# [[kv_namespaces]]
-# binding = "SESSIONS"
-# id = ""
+# Admin login sessions. Nandini's own KV namespace.
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "7299d8921a5a48bc83b083aef13b34bd"
 
 # Secrets (set via `wrangler secret put`, NEVER committed):
 #   ADMIN_USERNAME, ADMIN_PASSWORD_HASH, SESSION_SECRET
