@@ -12,7 +12,7 @@ crons = ["0 3 * * *"]  # 03:00 UTC daily
 [vars]
 RESUME_FILENAME = "Nandini_HR_Resume.pdf"  # TODO: set to Nandini's resume download name
 RESUME_OBJECT_KEY = "resume.pdf"
-ALLOWED_ORIGIN = "https://CHANGE-ME.github.io"  # TODO: https://<nandini-github-username>.github.io
+ALLOWED_ORIGIN = "https://nandini-upadhyay.github.io"
 SESSION_TTL_SECONDS = "28800"
 # Contact-form lead notifications are sent server-side via FormSubmit (see
 # src/lib/email.ts). The destination identifier lives in the FORMSUBMIT_CODE secret,

@@ -18,8 +18,7 @@ export const site = {
   // While it still contains "CHANGE-ME" the site keeps working: the resume link
   // falls back to /public and analytics beacons are skipped.
   workerUrl: 'https://CHANGE-ME.workers.dev',
-  // TODO: set to https://<nandini-github-username>.github.io/<repo-name>
-  url: 'https://CHANGE-ME.github.io/nandini-portfolio',
+  url: 'https://nandini-upadhyay.github.io/portfolio',
   description:
     'Detail-oriented HR Operations Specialist with 3.5+ years supporting global onboarding, background verification, and I-9/E-Verify compliance across the US & India - with strong HR analytics in Power BI and Excel.',
   socials: {
