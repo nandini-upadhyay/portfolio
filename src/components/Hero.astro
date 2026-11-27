@@ -111,10 +111,6 @@ const initials = site.name
         >
           <Icon name="lucide:mail" class="h-5 w-5" />
         </a>
-        <span class="inline-flex items-center gap-1.5 text-sm text-slate-400">
-          <Icon name="lucide:map-pin" class="h-4 w-4" />
-          {site.location}
-        </span>
       </div>
     </div>
 
@@ -128,10 +124,9 @@ const initials = site.name
         >
           {initials}
         </div>
-        <p class="mt-4 text-center text-lg font-bold">{site.name}</p>
-        <p class="text-center text-sm font-medium text-brand-600 dark:text-brand-400">{site.role}</p>
+        <p class="mt-4 text-center text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">At a glance</p>
 
-        <div class="mt-6 grid grid-cols-2 gap-3">
+        <div class="mt-5 grid grid-cols-2 gap-3">
           {
             metrics.map((m) => (
               <div class="rounded-xl border border-slate-200 bg-white/70 p-3 text-center dark:border-line dark:bg-ink/40">
